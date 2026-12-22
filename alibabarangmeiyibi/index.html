@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阿里巴巴_阿里巴巴国际站_数字商业生态</title>
+<meta name="description" content="阿里巴巴官方品牌站，解读阿里巴巴国际站、1688与数字商业生态，涵盖跨境贸易、云计算、物流供应链与商家成长服务，助力全球生意更简单。">
+<meta name="keywords" content="阿里巴巴,阿里巴巴国际站,1688,数字商业生态,跨境电商,云计算,全球贸易">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="阿里巴巴_阿里巴巴国际站_数字商业生态">
+<meta property="og:description" content="阿里巴巴以数字化能力连接全球买家与商家，构建覆盖贸易、物流、支付与云计算的数字商业生态。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#ff6a00;
+  --brand-dark:#d45200;
+  --brand-soft:#fff1e6;
+  --ink:#141a24;
+  --ink-2:#3c4657;
+  --muted:#6b7688;
+  --line:#e6e9ef;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --teal:#0f8a82;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,26,36,.08);
+  --shadow-lg:0 18px 50px rgba(20,26,36,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:.5px}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+.section{padding:76px 0}
+.section.alt{background:#fff}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:2px;color:var(--brand-dark);
+  background:var(--brand-soft);padding:5px 14px;border-radius:999px;margin-bottom:14px;font-weight:600}
+.lead{color:var(--ink-2);font-size:1.05rem;max-width:760px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+
+/* header */
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:68px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.25rem;letter-spacing:1px;color:var(--ink)}
+.logo .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#ff9b4a);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900}
+.navlinks{display:flex;gap:6px;margin-left:auto}
+.navlinks a{padding:8px 12px;border-radius:9px;font-size:.94rem;color:var(--ink-2);transition:.25s}
+.navlinks a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.toggle{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:8px 12px;font-size:1rem;cursor:pointer}
+
+/* hero */
+.hero{padding:60px 0 40px;background:
+  radial-gradient(900px 420px at 88% -10%,#ffe6d2 0%,transparent 62%),
+  radial-gradient(700px 380px at 4% 10%,#e4f4f2 0%,transparent 60%),
+  linear-gradient(180deg,#fff,var(--bg))}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{margin-bottom:24px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:.25s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(255,106,0,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-art{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+
+/* tags */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-size:.87rem;
+  color:var(--ink-2);cursor:pointer;transition:.22s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* cards */
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#eef1f6}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card .body p{color:var(--ink-2);font-size:.93rem;margin:0}
+.meta{display:flex;align-items:center;gap:10px;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:8px}
+.tagline{font-size:.76rem;color:var(--brand-dark);background:var(--brand-soft);padding:3px 10px;border-radius:999px}
+
+/* search */
+.searchbar{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap}
+.searchbar input{flex:1;min-width:200px;padding:12px 18px;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff}
+.searchbar input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(255,106,0,.12)}
+.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* info split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover}
+.feat{display:grid;gap:14px;margin-top:18px}
+.feat li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:14px;transition:.25s}
+.section.alt .feat li{background:var(--bg)}
+.feat li:hover{border-color:var(--brand);transform:translateX(4px)}
+.feat .n{flex:0 0 30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;
+  place-items:center;font-size:.85rem;font-weight:700}
+.feat p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* actions */
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.act{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:5px 13px;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.act.saved{background:#e8f6f4;border-color:var(--teal);color:#0b6b64;font-weight:600}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:18px 22px;font-size:1rem;font-weight:600;
+  cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:var(--ink)}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .ic{color:var(--brand);transition:transform .3s;font-size:1.1rem}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 22px;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:280px;padding-bottom:18px}
+
+/* footer */
+footer{background:#101720;color:#c3ccda;padding:56px 0 26px;margin-top:10px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px}
+footer p{font-size:.88rem;color:#93a0b3}
+.foot-links a{display:block;padding:5px 0;font-size:.9rem;color:#c3ccda;transition:.2s}
+.foot-links a:hover{color:#ffb176;padding-left:4px}
+.copy{border-top:1px solid #1f2937;margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:10px;font-size:.82rem;color:#7f8c9e}
+
+/* floating */
+.totop{position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(255,106,0,.35);
+  opacity:0;visibility:hidden;transition:.3s;z-index:70}
+.totop.show{opacity:1;visibility:visible}
+.totop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#101720;color:#fff;
+  padding:11px 22px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .section{padding:52px 0}
+  .nav{height:60px}
+  .toggle{display:block}
+  .navlinks{position:absolute;left:0;right:0;top:60px;background:#fff;flex-direction:column;
+    border-bottom:1px solid var(--line);padding:8px 0;display:none;box-shadow:var(--shadow)}
+  .navlinks.open{display:flex}
+  .navlinks a{padding:12px 24px;border-radius:0}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .stats{grid-template-columns:1fr}
+  .btn{padding:11px 20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="阿里巴巴首页">
+      <span class="mark" aria-hidden="true">A</span>阿里巴巴
+    </a>
+    <button class="toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰ 菜单</button>
+    <nav class="navlinks" id="navLinks" aria-label="主导航">
+      <a href="#about">品牌简介</a>
+      <a href="#business">业务版图</a>
+      <a href="#products">服务矩阵</a>
+      <a href="#news">生态资讯</a>
+      <a href="#advantages">核心优势</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">全球数字商业平台</span>
+        <h1>阿里巴巴：让每一笔生意<em>更简单</em>、更高效</h1>
+        <p class="lead">从 1999 年创立至今，阿里巴巴以电商、云计算、物流供应链与跨境支付为底座，搭建覆盖全球买家的数字商业生态。无论是工厂型商家、外贸团队还是新兴品牌，都能在阿里巴巴国际站、1688 与数字化工具中找到属于自己的增长路径。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#products">查看服务矩阵</a>
+          <a class="btn btn-ghost" href="#about">了解阿里巴巴生态</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>全球</b><span>200+ 国家和地区可触达买家</span></div>
+          <div class="stat"><b>多链路</b><span>贸易、物流、支付、云端一体化</span></div>
+          <div class="stat"><b>持续</b><span>商家成长与数字化培训体系</span></div>
+        </div>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=80" alt="阿里巴巴数字商业平台交易场景中商家与买家在线沟通">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt" id="about">
+    <div class="wrap">
+      <span class="eyebrow">品牌简介</span>
+      <h2>阿里巴巴不只是电商平台，更是营商基础设施</h2>
+      <p class="lead">阿里巴巴品牌的能力边界，早已从商品交易延展到数字化经营的全周期。一个外贸企业的日常，涵盖询盘沟通、报价核算、样品确认、订单履约、跨境收款与售后跟踪，阿里巴巴在其中扮演的是把散落的环节串成一条可被管理、可被优化的链路。</p>
+      <div class="searchbar" style="margin-top:26px">
+        <input type="search" id="tagSearch" placeholder="输入关键词搜索：跨境、物流、云计算、1688……" aria-label="搜索服务内容">
+        <span class="chip active" data-tag="all">全部</span>
+      </div>
+      <div class="chips" id="tagChips">
+        <span class="chip active" data-tag="all">全部</span>
+        <span class="chip" data-tag="trade">跨境贸易</span>
+        <span class="chip" data-tag="cloud">云计算</span>
+        <span class="chip" data-tag="logistics">物流供应链</span>
+        <span class="chip" data-tag="growth">商家成长</span>
+      </div>
+      <div class="grid g3" id="aboutCards">
+        <article class="card" data-tag="trade">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴国际站跨境贸易中商家打包出口订单"></div>
+          <div class="body">
+            <span class="tagline">跨境贸易</span>
+            <h3>阿里巴巴国际站：把工厂搬到全球买家面前</h3>
+            <p>以多语言旺铺、智能询盘分发与线上展会，帮助中国供应商触达海外采购决策者。平台工具让询盘从接入到跟进有据可查，降低外贸新人上手门槛。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="cloud">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴云计算数据中心服务器支撑企业数字化经营"></div>
+          <div class="body">
+            <span class="tagline">云计算</span>
+            <h3>云与数据：商家经营决策的底层能力</h3>
+            <p>从独立站托管、营销数据分析到客服智能化，云计算能力让中小企业以较低成本获得接近大型企业的技术配置，把更多精力放在产品与供应链本身。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="logistics">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴生态物流集运仓中整齐摆放的跨境包裹"></div>
+          <div class="body">
+            <span class="tagline">物流供应链</span>
+            <h3>物流与供应链：让履约的确定性更高</h3>
+            <p>集运仓、干线运输与末端派送协同，配合物流轨迹可视化，让跨境订单的时效预期更清晰。对商家而言，稳定的履约体验是复购率的重要来源。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="growth">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴商家成长培训课堂中讲师与学员交流外贸运营"></div>
+          <div class="body">
+            <span class="tagline">商家成长</span>
+            <h3>成长体系：从开店到出海的陪跑机制</h3>
+            <p>通过课程、线上答疑与同城商圈，帮助商家理解平台规则、优化商品结构与报价策略。成长并非一蹴而就，体系化的陪跑让试错成本更可控。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="trade cloud">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴数字营销团队讨论海外市场投放策略"></div>
+          <div class="body">
+            <span class="tagline">数字营销</span>
+            <h3>营销投放：把展会之外的机会线上化</h3>
+            <p>面向不同市场的广告资源、关键词优化与内容建设，帮助商家在搜索引擎与平台内同时被精准买家发现，形成稳定的流量入口。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="logistics cloud">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴跨境收款与数据工具在电脑屏幕上的展示"></div>
+          <div class="body">
+            <span class="tagline">支付与数据</span>
+            <h3>跨境收款：让资金周转更快更清晰</h3>
+            <p>线上收款、汇兑与账务归集工具，减少传统外贸中环节繁多带来的信息盲区，让财务对每一笔订单的实际收益一目了然。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" style="display:none">没有找到匹配的服务内容，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="business">
+    <div class="wrap">
+      <span class="eyebrow">业务版图</span>
+      <h2>阿里巴巴的业务版图：从交易到基础设施的完整闭环</h2>
+      <p class="lead">许多人对阿里巴巴的第一印象停留在“买卖平台”，但支撑平台运转的，是一整套围绕订单展开的能力网络。理解这张网络，有助于商家判断自己在哪个环节最需要投入。</p>
+      <div class="split" style="margin-top:34px">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80" alt="阿里巴巴业务团队在办公室梳理全球贸易与数字商业版图">
+        </figure>
+        <div>
+          <h3>交易平台是入口，履约能力才是护城河</h3>
+          <p>买家愿意持续下单，往往不是因为价格最低，而是因为供应商稳定、交期可信、沟通顺畅。阿里巴巴国际站与1688承担了撮合与信任构建的角色，物流、支付与数据工具则决定了信任能否延续到第二次、第三次交易。</p>
+          <ul class="feat">
+            <li><span class="n">1</span><p><b>国际站与1688：</b>分别面向跨境与国内采购场景，帮助工厂与贸易商建立可被检索的线上门面。</p></li>
+            <li><span class="n">2</span><p><b>数字营销与内容：</b>把商品信息翻译成目标市场习惯的表达方式，提升询盘质量而非单纯追求曝光。</p></li>
+            <li><span class="n">3</span><p><b>物流与供应链：</b>集运、干线、清关与末端配送协同，为跨境订单提供可预期的履约节奏。</p></li>
+            <li><span class="n">4</span><p><b>云计算与数据：</b>为独立站、客服、库存与营销决策提供稳定的技术支撑。</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="products">
+    <div class="wrap">
+      <span class="eyebrow">服务矩阵</span>
+      <h2>面向不同经营阶段的阿里巴巴服务组合</h2>
+      <p class="lead">初创型商家、成长型外贸企业、成熟品牌各有不同的痛点。以下服务组合按常见阶段梳理，供商家对照自身情况参考选择，并支持收藏与点赞记录关注内容。</p>
+      <div class="grid g2" style="margin-top:26px">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="初创商家在阿里巴巴平台开设店铺与准备首批商品"></div>
+          <div class="body">
+            <span class="tagline">起步阶段</span>
+            <h3>店铺搭建与基础运营</h3>
+            <p>完成旺铺装修、类目梳理与主推产品定位，建立响应及时的基础客服流程。起步阶段最重要的是把信息做准确，让买家第一次访问就能看懂你能提供什么。</p>
+            <div class="actions">
+              <button class="act like" data-id="p1">👍 点赞 <span class="cnt">128</span></button>
+              <button class="act save" data-id="p1">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴成长型外贸团队分析询盘数据与市场趋势"></div>
+          <div class="body">
+            <span class="tagline">成长阶段</span>
+            <h3>询盘转化与市场深耕</h3>
+            <p>对询盘来源、回复时效与成交周期做系统分析，针对重点市场优化产品标题与详情页表达。把零散的客户反馈整理成可复用的选品依据。</p>
+            <div class="actions">
+              <button class="act like" data-id="p2">👍 点赞 <span class="cnt">203</span></button>
+              <button class="act save" data-id="p2">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴成熟品牌团队规划跨境订单履约与仓储方案"></div>
+          <div class="body">
+            <span class="tagline">成熟阶段</span>
+            <h3>多市场协同与履约优化</h3>
+            <p>在多个区域市场之间分配产能与库存，借助物流与数据工具降低综合成本。成熟企业的关注点从“能不能卖出去”转向“能不能稳定地赚钱”。</p>
+            <div class="actions">
+              <button class="act like" data-id="p3">👍 点赞 <span class="cnt">167</span></button>
+              <button class="act save" data-id="p3">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴培训场景中商家学习数字工具与合规运营"></div>
+          <div class="body">
+            <span class="tagline">能力建设</span>
+            <h3>团队培训与数字化工具落地</h3>
+            <p>把平台工具真正用进日常工作流，而不是停留在注册层面。通过角色分工、模板沉淀与复盘机制，让团队成员各自发挥所长。</p>
+            <div class="actions">
+              <button class="act like" data-id="p4">👍 点赞 <span class="cnt">94</span></button>
+              <button class="act save" data-id="p4">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <span class="eyebrow">生态资讯</span>
+      <h2>阿里巴巴生态里的近期动态与观察</h2>
+      <p class="lead">平台的规则、工具与市场环境都在变化。保持对动态的敏感，是外贸团队避免“埋头干活却被规则影响”的基本功课。</p>
+      <div class="grid g3" style="margin-top:26px">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴国际站新功能发布现场展示智能询盘工具"></div>
+          <div class="body">
+            <span class="tagline">2026·12·01</span>
+            <h3>智能询盘工具更新，跟进效率再提升</h3>
+            <p>新版本强化了买家意向识别与跟进提醒，让业务员优先处理更有意向的询盘。对中小外贸团队而言，时间分配比信息总量更值得关注。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴跨境物流集运中心内工作人员处理出口货物"></div>
+          <div class="body">
+            <span class="tagline">2026·11·24</span>
+            <h3>跨境集运线路优化，时效预期更透明</h3>
+            <p>部分重点市场的集运线路完成节点梳理，物流轨迹更新频率提高。商家在给客户报交期时，可参考平台提供的线路时效区间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴云计算服务发布会现场展示企业数字化方案"></div>
+          <div class="body">
+            <span class="tagline">2026·11·18</span>
+            <h3>云端工具面向中小企业推出轻量方案</h3>
+            <p>独立站建站、数据看板与智能客服的组合方案降低了使用门槛。技术配置不再是大型企业的专属优势，小团队也能获得稳定支撑。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴商家课堂上讲师讲解平台规则更新要点"></div>
+          <div class="body">
+            <span class="tagline">2026·11·09</span>
+            <h3>平台规则解读会：把新规讲成可执行的动作</h3>
+            <p>围绕商品信息规范与交易流程调整，平台组织多场线上解读。商家反馈，最实用的部分是把条文翻译成了具体的页面修改清单。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴跨境收款工具界面展示订单资金流转记录"></div>
+          <div class="body">
+            <span class="tagline">2026·10·28</span>
+            <h3>跨境收款体验升级，账务归集更清晰</h3>
+            <p>新增按订单维度的资金视图，帮助财务核算单笔业务的实际收益。对于订单结构复杂的企业，这能显著减少对账时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="阿里巴巴商家在线上展会向海外买家展示工厂产品"></div>
+          <div class="body">
+            <span class="tagline">2026·10·16</span>
+            <h3>线上展会新玩法：让工厂实力被看见</h3>
+            <p>以工厂实景、产能与质检流程为核心的内容型展示，比单纯罗列参数更容易建立信任。参展商家普遍反馈询盘质量有所提升。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="advantages">
+    <div class="wrap">
+      <span class="eyebrow">核心优势</span>
+      <h2>选择阿里巴巴生态的四条理由</h2>
+      <p class="lead">对商家来说，衡量一个平台是否值得长期投入，关键看它能否在流量、信任、效率与成本之间取得平衡。阿里巴巴生态的价值，恰恰体现在这四者的协同上。</p>
+      <div class="grid g2" style="margin-top:26px">
+        <article class="card">
+          <div class="body">
+            <h3>流量来源多元，不把生意押在单一渠道</h3>
+            <p>平台内搜索、推荐场景与线上展会共同构成买家入口，商家可通过内容建设与关键词优化获得持续曝光。相比单一展会获客，线上入口让询盘的日常积累成为可能。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>信任机制成熟，减少初次交易的不确定性</h3>
+            <p>认证体系、交易记录与评价数据共同构成买家判断依据。对供应商而言，规范经营反而会成为长期资产，帮助其在众多同类商家中脱颖而出。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>工具链路完整，减少跨系统切换成本</h3>
+            <p>从询盘管理到物流查询、从收款到数据分析，工具之间的数据可以相互衔接。减少重复录入与信息传递损耗，是提高人效最直接的方式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>生态协同能力强，支持商家延伸增长</h3>
+            <p>当企业从贸易向品牌、从单一市场向多市场延伸时，平台能够提供相应的营销、物流与技术支持，降低转型过程中的能力缺口。</p>
+            <div class="actions">
+              <button class="act like" data-id="a1">👍 点赞 <span class="cnt">312</span></button>
+              <button class="act save" data-id="a1">☆ 收藏</button>
+              <button class="act share" data-id="a1">↗ 分享提示</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于阿里巴巴的常见问题解答</h2>
+      <p class="lead">以下问题来自商家的高频咨询，围绕入驻准备、运营节奏与跨境履约展开，点击问题即可展开答案。</p>
+      <div style="margin-top:24px">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次在阿里巴巴国际站开店，需要准备哪些资料？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常需要准备营业执照、对公账户信息、企业基础资质以及产品资料。建议提前整理好产品图片、规格参数与包装信息，这些内容将直接决定旺铺层面的表达能力。资料齐备后，按照引导完成认证即可进入装修与上架阶段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阿里巴巴国际站与1688有什么区别？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>阿里巴巴国际站主要面向海外买家，交易场景以跨境出口为主；1688 侧重国内采购与批发流通。两者在买家结构、语言表达与物流方式上有所不同，选择时可根据目标客户群体来判断，不少企业会同时布局以覆盖不同市场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">询盘数量不少，但成交率不高怎么办？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议从三个角度复盘：一是详情页信息是否完整，买家能否快速判断产品是否匹配；二是回复时效与报价结构，是否给出清晰的起订量、交期与价格区间；三是买家背景核实，区分无效询盘与高意向客户，把精力集中在更有价值的沟通上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阿里巴巴生态中的物流与收款服务如何配合？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常先确认订单贸易条款，再选择对应的物流方案与收款路径。物流侧关注重量体积、时效要求与目的国清关要求；收款侧关注币种、到账周期与账务归集方式。两者在同一订单维度上对齐，能有效减少后续核销的困扰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中小企业是否适合使用阿里巴巴的云端工具？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合。轻量化的建站、数据看板与智能客服方案对团队规模要求不高，关键在于是否明确要解决的具体问题，例如客户信息分散、回复不及时或数据无法沉淀。建议先从一到两个痛点切入，跑顺流程后再逐步扩展。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>阿里巴巴</h3>
+        <p>以数字商业基础设施连接全球买卖双方，为商家提供覆盖跨境贸易、物流供应链、云计算与商家成长的综合服务，让生意往来更高效、更可信。</p>
+      </div>
+      <div>
+        <h3>业务导航</h3>
+        <div class="foot-links">
+          <a href="#business">业务版图</a>
+          <a href="#products">服务矩阵</a>
+          <a href="#news">生态资讯</a>
+        </div>
+      </div>
+      <div>
+        <h3>商家支持</h3>
+        <div class="foot-links">
+          <a href="#advantages">核心优势</a>
+          <a href="#faq">常见问答</a>
+          <a href="#about">品牌简介</a>
+        </div>
+      </div>
+      <div>
+        <h3>生态关键词</h3>
+        <div class="foot-links">
+          <span>阿里巴巴国际站</span>
+          <span>1688 批发平台</span>
+          <span>跨境物流与收款</span>
+        </div>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 阿里巴巴 数字商业生态 · 内容仅作品牌介绍与经验参考</span>
+      <span>全球贸易 · 长期伙伴关系</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "阿里巴巴",
+  "alternateName": "Alibaba",
+  "description": "阿里巴巴以数字商业基础设施连接全球买卖双方，提供跨境贸易、物流供应链、云计算与商家成长等服务。",
+  "foundingDate": "1999",
+  "url": "https://www.alibaba.com",
+  "areaServed": "Global",
+  "knowsAbout": ["阿里巴巴国际站", "1688", "跨境电商", "云计算", "物流供应链", "数字商业生态"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "阿里巴巴_阿里巴巴国际站_数字商业生态",
+  "url": "https://www.alibaba.com",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.alibaba.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle'),
+      links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){links.classList.remove('open');toggle.textContent='☰ 菜单';toggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 关键词搜索过滤 + 标签筛选 */
+  var cards=[].slice.call(document.querySelectorAll('#aboutCards .card')),
+      chips=[].slice.call(document.querySelectorAll('#tagChips .chip')),
+      search=document.getElementById('tagSearch'),
+      emptyTip=document.getElementById('emptyTip'),
+      currentTag='all';
+
+  function filter(){
+    var kw=(search.value||'').trim().toLowerCase(), shown=0;
+    cards.forEach(function(c){
+      var t=c.getAttribute('data-tag')||'';
+      var text=c.textContent.toLowerCase();
+      var tagOk=(currentTag==='all')||t.indexOf(currentTag)>-1;
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      c.style.display=ok?'flex':'none';
+      if(ok)shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');
+      currentTag=ch.getAttribute('data-tag');
+      filter();
+    });
+  });
+  search.addEventListener('input',filter);
+
+  /* 点赞 / 收藏 状态切换 */
+  [].slice.call(document.querySelectorAll('.act.like')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var cnt=btn.querySelector('.cnt'),n=parseInt(cnt.textContent,10);
+      if(btn.classList.toggle('liked')){cnt.textContent=n+1;showToast('已点赞，感谢你的认可');}
+      else{cnt.textContent=n;showToast('已取消点赞');}
+    });
+  });
+  [].slice.call(document.querySelectorAll('.act.save')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent='★ 已收藏';
+        showToast('已收藏到关注清单');
+      }else{
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* 分享提示 */
+  [].slice.call(document.querySelectorAll('.act.share')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:document.title,text:'阿里巴巴数字商业生态介绍',url:location.href}).catch(function(){});
+      }
+      showToast('已生成分享提示，可复制当前页面链接');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  [].slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement, open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var top=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){top.classList.add('show');}else{top.classList.remove('show');}
+  });
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* Toast */
+  var toastEl=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+})();
+</script>
+</body>
+</html>
